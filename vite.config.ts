@@ -7,7 +7,7 @@ import { defineConfig, type Plugin } from 'vite';
 import { VitePWA } from 'vite-plugin-pwa';
 
 /** GitHub Pages sub-path: https://maliha-bit.github.io/DengueGuardBD/ (case-sensitive). */
-const PAGES_BASE = '/DengueGuardBD/';
+const PAGES_BASE = '/MosquitoCareBD/';
 
 /**
  * Vendor chunks: Leaflet and Recharts are only reached from lazily loaded pages, so they never
