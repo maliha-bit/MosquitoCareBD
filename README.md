@@ -6,7 +6,7 @@ appointments, symptom triage, home care guidance, labs, blood/platelet donors an
 reporting. Staff portals cover Hospital Staff, Lab Staff, Health Authority Officers and the System
 Administrator.
 
-**Live demo:** https://maliha-bit.github.io/DengueGuardBD/
+**Live demo:** maliha-bit.github.io/MosquitoCareBD/
 
 Requirements: `docs/DengueGuard_BD_SRS.pdf` (FR01–FR39, NFR01–NFR32, UC01–UC35).
 
